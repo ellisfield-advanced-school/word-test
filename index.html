@@ -1222,6 +1222,8 @@ const ORDER = [
 
 /* --- 1-3a. 図（SVG）。問題に fig: FIGS.○○ と書くと、問題文の上に表示される。画像ファイルを使わないので軽い --- */
 const FIGS = {
+    // 図：幕末の貿易（空欄①〜④）
+    boeki: `<svg viewBox="0 0 400 250" role="img" aria-label="幕末の貿易（1865年）の輸入品と輸出品の割合の図"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#777" stroke-width="1.5"/></pattern></defs><rect width="400" height="250" fill="#ffffff"/><g font-family="sans-serif" fill="#222"><rect x="8" y="6" width="48" height="24" fill="#ffffff" stroke="#222" stroke-width="1.5"/><text x="32" y="18" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold">輸入</text><rect x="236" y="6" width="48" height="24" fill="#ffffff" stroke="#222" stroke-width="1.5"/><text x="260" y="18" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold">輸出</text><path d="M110.0 78.0A54 54 0 0 1 118.1 185.4L114.2 159.7A28 28 0 0 0 110.0 104.0Z" fill="#f6c9d6" stroke="#555" stroke-width="1"/><path d="M118.1 185.4A54 54 0 0 1 65.1 101.9L86.7 116.4A28 28 0 0 0 114.2 159.7Z" fill="url(#hatch)" stroke="#555" stroke-width="1"/><path d="M65.1 101.9A54 54 0 0 1 84.0 84.7L96.5 107.5A28 28 0 0 0 86.7 116.4Z" fill="#c9c9c9" stroke="#555" stroke-width="1"/><path d="M84.0 84.7A54 54 0 0 1 110.0 78.0L110.0 104.0A28 28 0 0 0 96.5 107.5Z" fill="#ffffff" stroke="#555" stroke-width="1"/><text x="110" y="123" font-size="12" text-anchor="middle" dominant-baseline="central">1407.7</text><text x="110" y="140" font-size="12" text-anchor="middle" dominant-baseline="central">万ドル</text><line x1="164" y1="126" x2="170" y2="126" stroke="#555" stroke-width="1"/><rect x="170" y="115" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="193" y="126" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（①）</text><text x="193" y="148" font-size="13" text-anchor="middle" dominant-baseline="central">47.6％</text><line x1="66" y1="160" x2="52" y2="168" stroke="#555" stroke-width="1"/><rect x="7" y="165" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="30" y="176" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（②）</text><text x="30" y="198" font-size="13" text-anchor="middle" dominant-baseline="central">36.8％</text><line x1="74" y1="92" x2="52" y2="84" stroke="#555" stroke-width="1"/><text x="30" y="64" font-size="13" text-anchor="middle" dominant-baseline="central">武器</text><text x="30" y="81" font-size="13" text-anchor="middle" dominant-baseline="central">7.6％</text><line x1="97" y1="80" x2="92" y2="70" stroke="#555" stroke-width="1"/><text x="92" y="48" font-size="13" text-anchor="middle" dominant-baseline="central">その他</text><text x="92" y="62" font-size="13" text-anchor="middle" dominant-baseline="central">8.0％</text><path d="M290.0 78.0A54 54 0 1 1 244.8 102.5L266.5 116.7A28 28 0 1 0 290.0 104.0Z" fill="#c9c9c9" stroke="#555" stroke-width="1"/><path d="M244.8 102.5A54 54 0 0 1 272.3 81.0L280.8 105.5A28 28 0 0 0 266.5 116.7Z" fill="#f6c9d6" stroke="#555" stroke-width="1"/><path d="M272.3 81.0A54 54 0 0 1 290.0 78.0L290.0 104.0A28 28 0 0 0 280.8 105.5Z" fill="#ffffff" stroke="#555" stroke-width="1"/><text x="290" y="123" font-size="12" text-anchor="middle" dominant-baseline="central">1849.1</text><text x="290" y="140" font-size="12" text-anchor="middle" dominant-baseline="central">万ドル</text><line x1="318" y1="178" x2="336" y2="190" stroke="#555" stroke-width="1"/><rect x="335" y="187" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="358" y="198" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（③）</text><text x="358" y="220" font-size="13" text-anchor="middle" dominant-baseline="central">84.2％</text><line x1="257" y1="88" x2="246" y2="80" stroke="#555" stroke-width="1"/><rect x="199" y="59" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="222" y="70" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（④）</text><text x="222" y="92" font-size="13" text-anchor="middle" dominant-baseline="central">10.5％</text><line x1="281" y1="78" x2="292" y2="66" stroke="#555" stroke-width="1"/><text x="310" y="48" font-size="13" text-anchor="middle" dominant-baseline="central">その他</text><text x="310" y="62" font-size="13" text-anchor="middle" dominant-baseline="central">5.3％</text><text x="110" y="204" font-size="14" text-anchor="middle" dominant-baseline="central">（1865年）</text><text x="282" y="214" font-size="14" text-anchor="middle" dominant-baseline="central">（1865年）</text><text x="8" y="238" font-size="12" text-anchor="start" dominant-baseline="central">＊②は綿糸をふくむ</text><text x="190" y="238" font-size="12" text-anchor="start" dominant-baseline="central">＊③はまゆ、蚕卵紙をふくむ</text></g></svg>`,
     alliance: `<svg viewBox="0 0 360 250" role="img" aria-label="第一次世界大戦前の国際関係の図">
 <g stroke-width="2" fill="none">
 <line x1="90" y1="30" x2="270" y2="30" stroke="#2a6fb0"/>
@@ -3365,6 +3367,41 @@ const EDO = [
               a: "王政復古の大号令", wrong: ["大政奉還", "五箇条の御誓文", "版籍奉還"] },
             { q: "1868年に始まった旧幕府軍と新政府軍との一連の戦いを何というか。",
               a: "戊辰戦争", wrong: ["西南戦争", "日清戦争", "日露戦争"] }
+        ],
+        // 追加の問題：一問一答にない内容（まとめのページから作成）
+        extra: [
+            { q: "図の（①）は、1865年に輸入品の約半分をしめた品物である。何というか。",
+              a: "毛織物", wrong: ["綿織物", "生糸", "茶"], fig: FIGS.boeki },
+            { q: "図の（②）は、1865年に輸入品の約37％をしめた品物である。何というか。",
+              a: "綿織物", wrong: ["毛織物", "生糸", "茶"], fig: FIGS.boeki },
+            { q: "図の（③）は、1865年に輸出品の約84％をしめた、最大の輸出品である。何というか。",
+              a: "生糸", wrong: ["茶", "毛織物", "綿織物"], fig: FIGS.boeki },
+            { q: "図の（④）は、1865年に輸出品の約10％をしめた、生糸に次ぐ輸出品である。何というか。",
+              a: "茶", wrong: ["毛織物", "綿織物", "武器"], fig: FIGS.boeki },
+            { q: "日米和親条約を結んだことで、日本は鎖国をやめて（　）した。（　）にあてはまる語句は何か。",
+              a: "開国", wrong: ["倒幕", "攘夷", "改革"] },
+            { q: "領事裁判権を認め、関税自主権がないなど、日本にとって不利な内容の条約を何というか。",
+              a: "不平等条約", wrong: ["平和条約", "軍事同盟", "安全保障条約"] },
+            { q: "井伊直弼が、幕府に反対した大名や公家、尊王攘夷派の藩士を処罰した事件を何というか。",
+              a: "安政の大獄", wrong: ["桜田門外の変", "生麦事件", "禁門の変"] },
+            { q: "桜田門外の変のあと、幕府が朝廷（公）と幕府（武）の協力によって政局を安定させようとした動きを何というか。",
+              a: "公武合体", wrong: ["尊王攘夷", "大政奉還", "王政復古"] },
+            { q: "開国直後、日本最大の貿易港となった港はどこか。",
+              a: "横浜", wrong: ["長崎", "函館", "新潟"] },
+            { q: "開国後、生糸の買いしめや金貨の流出などにより、国内ではどのようなことが起こったか。",
+              a: "物価が上昇した", wrong: ["物価が下落した", "米の生産量が急増した", "貿易が停止した"] },
+            { q: "開国後の物価の上昇で生活が苦しくなり、江戸や大阪周辺で起こった、貧しい人々による一揆を何というか。",
+              a: "世直し一揆", wrong: ["島原・天草一揆", "正長の土一揆", "加賀の一向一揆"] },
+            { q: "下関砲台を占領した4国の連合艦隊に参加していなかった国はどこか。",
+              a: "ロシア", wrong: ["イギリス", "フランス", "アメリカ"] },
+            { q: "①薩摩藩の大名行列を横切ったイギリス商人が殺害された事件を何というか。②この事件をきっかけに、薩摩藩とイギリスの間で起こった戦いを何というか。",
+              a: "①生麦事件　②薩英戦争", wrong: ["①桜田門外の変　②薩英戦争", "①生麦事件　②戊辰戦争", "①禁門の変　②西南戦争"] },
+            { q: "坂本龍馬の仲立ちで、長州藩と薩摩藩が結んだ、倒幕を目指す同盟を何というか。",
+              a: "薩長同盟", wrong: ["公武合体", "日英同盟", "三国同盟"] },
+            { q: "江戸城の明けわたしにあたり、西郷隆盛と会談した旧幕府側の人物はだれか。",
+              a: "勝海舟", wrong: ["坂本龍馬", "木戸孝允", "高杉晋作"] },
+            { q: "①戊辰戦争の最初の戦いを何というか。②戊辰戦争で、函館で旧幕府軍が降伏した戦いを何というか。",
+              a: "①鳥羽・伏見の戦い　②五稜郭の戦い", wrong: ["①五稜郭の戦い　②鳥羽・伏見の戦い", "①薩英戦争　②五稜郭の戦い", "①鳥羽・伏見の戦い　②西南戦争"] }
         ]
     }
 ];
@@ -3402,7 +3439,16 @@ const EDO_DATES = [
     { y: 1854, e: "日米和親条約の締結", l: [5] },
     { y: 1858, e: "日米修好通商条約の締結", l: [5] },
     { y: 1867, e: "大政奉還", l: [5] },
-    { y: 1868, e: "戊辰戦争の開始", l: [5] }
+    { y: 1868, e: "戊辰戦争の開始", l: [5] },
+    { y: 1858, e: "安政の大獄の開始", l: [5] },
+    { y: 1860, e: "桜田門外の変", l: [5] },
+    { y: 1862, e: "生麦事件", l: [5] },
+    { y: 1863, e: "薩英戦争", l: [5] },
+    { y: 1864, e: "4国連合艦隊による下関砲台の占領", l: [5] },
+    { y: 1866, e: "薩長同盟の成立", l: [5] },
+    { y: 1867, e: "王政復古の大号令", l: [5] },
+    { y: 1868, e: "江戸城の明けわたし", l: [5] },
+    { y: 1869, e: "五稜郭の戦い（戊辰戦争の終わり）", l: [5] }
 ];
 
 /* --- 1-4. 最初の画面のコース一覧（色もここで指定） --- */
@@ -3442,6 +3488,7 @@ const SECTIONS = [
 
 /* 最初の画面の下に表示する更新日（新しい版が読み込まれたか確認するため。更新のたびに書きかえる） */
 const APP_UPDATES = [
+    "2026/11/29 江戸時代 第5回に追加の問題（16問）と年代",
     "2026/11/29 江戸時代 第1回を追加（16問）と年代",
     "2026/11/28 近現代 第16回に追加の問題（14問）と年代",
     "2026/11/28 近現代 第15回に追加の問題（14問）と年代",
