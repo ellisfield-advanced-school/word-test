@@ -3525,7 +3525,7 @@ const SECTIONS = [
     },
     {
         id: "civics", title: "公民", icon: "⚖️", c1: "#795548", c2: "#bf8f6b", type: "lessons",
-        lessons: CIVICS, dates: CIVICS_DATES, yearsByLesson: false,   // 公民は「全範囲」の年代問題だけ
+        lessons: CIVICS, dates: CIVICS_DATES, yearsByLesson: true,   // 各回にも年代問題のボタンを出す（年代データのない回は、ボタンを出さない）
         searchExample: "三権分立、第4回", lookupExample: "三権分立",
         lookupPrompt: term =>
             `日本の中学校の公民で学ぶ「${term}」について、中学生にもわかるように、やさしい言葉で短く説明してください。` +
@@ -3535,6 +3535,7 @@ const SECTIONS = [
 
 /* 最初の画面の下に表示する更新日（新しい版が読み込まれたか確認するため。更新のたびに書きかえる） */
 const APP_UPDATES = [
+    "2026/12/08 公民の各回に年代問題を追加",
     "2026/12/08 公民 第13回「消費生活と経済」を追加（17問）と年代",
     "2026/12/06 江戸時代 第5回に追加の問題（16問）と年代",
     "2026/11/29 江戸時代 第1回を追加（16問）と年代",
@@ -4046,7 +4047,7 @@ function showHistoryLesson(sec, lesson, word = "", fromWord = "") {
             class: "btn cat-btn", text: `🎲 追加の問題 ランダム ${Math.min(10, lesson.extra.length)}問`,
             onclick: () => startExtra(sec, lesson, backHere, "random")
         }) : null,
-        sec.yearsByLesson ? el("button", {
+        sec.yearsByLesson && yearQuizSize(sec.dates, lesson.no) > 0 ? el("button", {
             class: "btn cat-btn", text: `🕰 年代問題（${yearQuizSize(sec.dates, lesson.no)}問）`,
             onclick: () => startYearQuiz(sec, lesson.no, backHere)
         }) : null,
