@@ -1222,6 +1222,8 @@ const ORDER = [
 
 /* --- 1-3a. 図（SVG）。問題に fig: FIGS.○○ と書くと、問題文の上に表示される。画像ファイルを使わないので軽い --- */
 const FIGS = {
+    // 図：江戸時代 第6回 イギリスの三角貿易（空欄）
+    sankaku: `<svg viewBox="0 0 400 290" role="img" aria-label="イギリスの三角貿易の図" xmlns="http://www.w3.org/2000/svg"><defs></defs><rect width="400" height="290" fill="#ffffff"/><g font-family="sans-serif" fill="#222"><path d="M40 56 L52 40 L62 50 L72 44 L78 62 L70 84 L54 92 L44 80Z" fill="#b8b8b8" stroke="#555"/><path d="M262 56 L290 30 L330 24 L368 40 L384 72 L370 104 L340 120 L318 140 L296 124 L270 100Z" fill="#b8b8b8" stroke="#555"/><path d="M150 206 L200 196 L232 212 L214 244 L196 270 L172 240Z" fill="#b8b8b8" stroke="#555"/><line x1="262" y1="48" x2="108.0" y2="48.0" stroke="#222" stroke-width="3"/><polygon points="100,48 110.1,43.7 110.1,52.3" fill="#222"/><line x1="100" y1="88" x2="254.0" y2="88.0" stroke="#222" stroke-width="3" stroke-dasharray="6 4"/><polygon points="262,88 251.9,92.3 251.9,83.7" fill="#222"/><line x1="56" y1="104" x2="140.8" y2="202.9" stroke="#222" stroke-width="3"/><polygon points="146,209 136.2,204.1 142.7,198.5" fill="#222"/><line x1="162" y1="198" x2="77.2" y2="99.1" stroke="#222" stroke-width="3" stroke-dasharray="6 4"/><polygon points="72,93 81.8,97.9 75.3,103.5" fill="#222"/><line x1="212" y1="200" x2="282.0" y2="139.2" stroke="#222" stroke-width="3"/><polygon points="288,134 283.2,143.9 277.5,137.4" fill="#222"/><line x1="300" y1="148" x2="230.0" y2="208.8" stroke="#222" stroke-width="3" stroke-dasharray="6 4"/><polygon points="224,214 228.8,204.1 234.5,210.6" fill="#222"/><rect x="37.0" y="7" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="60" y="18" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（①）</text><text x="180" y="28" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#222">茶・絹</text><text x="180" y="112" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#222">銀</text><text x="46" y="150" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#222">工業製品・</text><text x="46" y="168" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#222">綿織物</text><text x="150" y="138" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#222">銀</text><rect x="97.0" y="239" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="120" y="250" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（②）</text><text x="224" y="150" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#222">アヘン</text><text x="300" y="194" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#222">銀</text><text x="330" y="76" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#222" font-weight="bold">中国（清）</text></g></svg>`,
     // 図：理科（生物）第3回 腎臓と排出系（空欄）
     jinzo: `<svg viewBox="0 0 400 272" role="img" aria-label="ヒトの腎臓と排出系の図" xmlns="http://www.w3.org/2000/svg"><defs></defs><rect width="400" height="272" fill="#ffffff"/><g font-family="sans-serif" fill="#222"><line x1="185" y1="26" x2="185" y2="170" stroke="#5b7fd0" stroke-width="12" stroke-linecap="round"/><line x1="216" y1="26" x2="216" y2="170" stroke="#d9534f" stroke-width="12" stroke-linecap="round"/><path d="M179 100 L146 100" stroke="#5b7fd0" stroke-width="5" fill="none"/><path d="M254 100 L222 100" stroke="#d9534f" stroke-width="5" fill="none"/><path d="M222 142 L146 142" stroke="#ffffff" stroke-width="9" fill="none"/><path d="M179 122 L254 122" stroke="#ffffff" stroke-width="9" fill="none"/><path d="M222 142 L146 142" stroke="#d9534f" stroke-width="5" fill="none"/><path d="M179 122 L254 122" stroke="#5b7fd0" stroke-width="5" fill="none"/><path d="M138 62 Q100 70 104 112 Q108 150 136 154 Q146 148 142 130 Q132 118 144 104 Q150 84 138 62Z" fill="#f0b774" stroke="#a66b2a" stroke-width="1.5"/><path d="M262 62 Q300 70 296 112 Q292 150 264 154 Q254 148 258 130 Q268 118 256 104 Q250 84 262 62Z" fill="#f0b774" stroke="#a66b2a" stroke-width="1.5"/><path d="M138 154 Q142 212 190 232 M262 154 Q258 212 210 232" fill="none" stroke="#e6c25a" stroke-width="5" stroke-linecap="round"/><ellipse cx="200" cy="246" rx="30" ry="22" fill="#f7d98c" stroke="#a88a20" stroke-width="1.5"/><line x1="62" y1="104" x2="102" y2="104" stroke="#555" stroke-width="1"/><rect x="17.0" y="93" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="40" y="104" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（①）</text><line x1="62" y1="196" x2="148" y2="196" stroke="#555" stroke-width="1"/><rect x="17.0" y="185" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="40" y="196" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（②）</text><line x1="332" y1="248" x2="232" y2="248" stroke="#555" stroke-width="1"/><rect x="331.0" y="237" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="354" y="248" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（③）</text><line x1="332" y1="50" x2="222" y2="50" stroke="#555" stroke-width="1"/><rect x="331.0" y="39" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="354" y="50" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（④）</text><line x1="62" y1="50" x2="179" y2="50" stroke="#555" stroke-width="1"/><rect x="17.0" y="39" width="46" height="22" rx="4" fill="#fff4d6" stroke="#d08a00"/><text x="40" y="50" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">（⑤）</text></g></svg>`,
     // 図：理科（生物）第3回 皮膚と汗せん（空欄）
@@ -3741,6 +3743,57 @@ const EDO = [
               a: "南京条約", wrong: ["天津条約", "北京条約", "下関条約"] },
             { q: "1857年にイギリスの植民地で起きた、大規模な反乱を何というか。",
               a: "インド大反乱", wrong: ["アヘン戦争", "太平天国の乱", "義和団事件"] }
+        ],
+        // 追加の問題：一問一答にない内容（まとめのページから作成）
+        extra: [
+            { q: "図の（①）は、産業革命が起こり、「世界の工場」とよばれた国である。何というか。",
+              a: "イギリス", wrong: ["フランス", "ロシア", "インド"], fig: FIGS.sankaku },
+            { q: "図の（②）は、イギリスの植民地で、アヘンが栽培された国である。何というか。",
+              a: "インド", wrong: ["清", "イギリス", "オランダ"], fig: FIGS.sankaku },
+            { q: "名誉革命の翌年に制定された、議会の権利を確認する法律を何というか。",
+              a: "権利章典", wrong: ["人権宣言", "独立宣言", "ナポレオン法典"] },
+            { q: "名誉革命で始まった、議会を尊重する国王を立てる政治体制を何というか。",
+              a: "立憲君主制", wrong: ["共和制", "絶対王政", "軍事政権"] },
+            { q: "ピューリタン革命で実現した、国王のいない政治体制を何というか。",
+              a: "共和制", wrong: ["立憲君主制", "絶対王政", "連邦制"] },
+            { q: "アメリカ合衆国が独立戦争に勝利したのち定めた、世界初の成文憲法を何というか。",
+              a: "合衆国憲法", wrong: ["権利章典", "人権宣言", "ナポレオン法典"] },
+            { q: "アメリカ合衆国憲法は、人民主権、連邦制、（　）を柱としている。（　）にあてはまる語句は何か。",
+              a: "三権分立", wrong: ["社会契約説", "絶対王政", "資本主義"] },
+            { q: "啓蒙思想のうち、社会契約説と抵抗権を唱えたのはだれか。",
+              a: "ロック", wrong: ["モンテスキュー", "ルソー", "マルクス"] },
+            { q: "啓蒙思想のうち、『法の精神』を著し、三権分立を唱えたのはだれか。",
+              a: "モンテスキュー", wrong: ["ロック", "ルソー", "クロムウェル"] },
+            { q: "啓蒙思想のうち、社会契約説と人民主権を唱えたのはだれか。",
+              a: "ルソー", wrong: ["ロック", "モンテスキュー", "ワシントン"] },
+            { q: "ナポレオンが制定した法典を何というか。",
+              a: "ナポレオン法典", wrong: ["権利章典", "人権宣言", "合衆国憲法"] },
+            { q: "産業革命で、機械を動かす動力として使われた機関は何か。",
+              a: "蒸気機関", wrong: ["電気", "原子力", "風車"] },
+            { q: "産業革命で、イギリスは何とよばれたか。",
+              a: "世界の工場", wrong: ["世界の銀行", "世界の市場", "世界の倉庫"] },
+            { q: "資本主義のもとで、労働者が賃金や労働条件の改善を求めて結成した組織を何というか。",
+              a: "労働組合", wrong: ["株仲間", "軍隊", "政党"] },
+            { q: "社会主義の考えを、著書などで広めた人物はだれか。",
+              a: "マルクス", wrong: ["ルソー", "ロック", "ビスマルク"] },
+            { q: "イギリスで整った、2つの政党が政権を争う仕組みを何というか。",
+              a: "二大政党制", wrong: ["一党独裁", "多党制", "連邦制"] },
+            { q: "スペインやポルトガルの植民地から独立した中南アメリカの国のうち、ポルトガルの植民地だった国はどこか。",
+              a: "ブラジル", wrong: ["メキシコ", "アルゼンチン", "インド"] },
+            { q: "清とイギリスの間で、アヘンをめぐって起こった戦争を何というか。",
+              a: "アヘン戦争", wrong: ["南北戦争", "インド大反乱", "太平天国の乱"] },
+            { q: "南京条約のあと、洪秀全を中心に、清で起こった農民の反乱を何というか。",
+              a: "太平天国の乱", wrong: ["インド大反乱", "義和団事件", "辛亥革命"] },
+            { q: "太平天国の乱を指導した人物はだれか。",
+              a: "洪秀全", wrong: ["孫文", "康熙帝", "李鴻章"] },
+            { q: "インド大反乱をイギリスが鎮圧したあと、イギリス国王は何になったか。",
+              a: "インド皇帝", wrong: ["インド総督", "東インド会社の社長", "清の皇帝"] },
+            { q: "ヨーロッパの国々によって、大部分が植民地になった地域はどこか。",
+              a: "東南アジア", wrong: ["中南アメリカ", "東アジア", "北アメリカ"] },
+            { q: "1851年に、第一回万国博覧会が開かれた都市はどこか。",
+              a: "ロンドン", wrong: ["パリ", "ニューヨーク", "ベルリン"] },
+            { q: "1661年から親政を行い、フランスの絶対王政の全盛期を築いた国王はだれか。",
+              a: "ルイ14世", wrong: ["ナポレオン", "ルイ16世", "クロムウェル"] }
         ]
     },
     {
@@ -3874,12 +3927,17 @@ const EDO_DATES = [
     { y: 1837, e: "大塩平八郎の乱", l: [5] },
     { y: 1839, e: "蛮社の獄（渡辺崋山、高野長英が処罰される）", l: [5] },
     { y: 1841, e: "天保の改革の開始", l: [5] },
+    { y: 1688, e: "名誉革命", l: [6] },
+    { y: 1775, e: "アメリカの独立戦争の開始", l: [6] },
     { y: 1776, e: "アメリカの独立宣言", l: [6] },
     { y: 1789, e: "フランスの人権宣言", l: [6] },
     { y: 1804, e: "ナポレオンが皇帝になる", l: [6] },
+    { y: 1840, e: "アヘン戦争", l: [6] },
     { y: 1842, e: "南京条約の締結", l: [6] },
+    { y: 1851, e: "太平天国の乱", l: [6] },
     { y: 1857, e: "インド大反乱", l: [6] },
     { y: 1861, e: "南北戦争の開始", l: [6] },
+    { y: 1871, e: "ビスマルクがドイツを統一", l: [6] },
     { y: 1853, e: "ペリーの浦賀来航", l: [7] },
     { y: 1854, e: "日米和親条約の締結", l: [7] },
     { y: 1858, e: "日米修好通商条約の締結", l: [7] },
@@ -4262,6 +4320,7 @@ const SECTIONS = [
 
 /* 最初の画面の下に表示する更新日（新しい版が読み込まれたか確認するため。更新のたびに書きかえる） */
 const APP_UPDATES = [
+    "2026/12/30 歴史 室町～江戸時代 第6回に追加の問題（24問）と年代",
     "2026/12/30 歴史 室町～江戸時代 第5回に追加の問題（27問）と年代",
     "2026/12/27 理科（生物）第3回「排出」を追加",
     "2026/12/25 理科（生物）第2回の追加の問題を2つに分け、問題を整理",
